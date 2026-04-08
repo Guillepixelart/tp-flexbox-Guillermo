@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efercicio de flex 8</title>
+   <!-- le cambie algunas cosas pq sis JAJA no me mates-->
+     <style>
+  body{
+    font-family: sans-serif;
+    display: flex;
+    padding: 20px;
+    height: 100vh;
+    box-sizing: border-box;
+  }
+  .izquierda{
+    flex: 2;
+    padding: 12px;
+    background: rgb(28, 121, 114);
+    color: white;
+  }
+  .derecha{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .fila{
+    flex: 1 1 100%;
+    border: 1px solid rgb(28, 121, 114);
+    padding: 24px;
+  }
+</style>
+</head>
+<body>
+<div class="izquierda">Columna izquierdassss</div>
+<div class="derecha">
+  <div class="fila">Derech alta</div>
+  <div class="fila">Derecha baja</div>
+</div>  
+</body>
+</html>

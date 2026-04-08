@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efercicio de flex 5</title>
+   <!-- holap prof si lees esto...no copie ok? ;C -->
+     <style>
+        .main{
+            display: flex;
+            gap: 2px;
+            min-height: 100vh;
+           font-family: sans-serif;
+       }
+       div{
+           display: block;
+        }
+        .main .side1{
+            background: rgb(133, 215, 239);
+            flex: 1;
+        }
+        .main .side2{
+            background: rgb(193, 219, 210);
+            flex: 4;
+
+        }
+        .main .side1,.side2{
+            height: 100vh;
+            padding: 12px 24px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="side1">contenido lateral</div>
+        <div class="side2">Esto sería el contenido principal JUEJUE</div> 
+    </div>
+</body>
+</html>

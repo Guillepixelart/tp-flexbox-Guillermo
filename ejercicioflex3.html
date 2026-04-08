@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efercicio de flex 3</title>
+     <style>
+       main{
+       /*  width: 90%;
+        height: 90%; */
+         display: flex;
+         flex-flow: row;
+         justify-content: space-between;
+       }
+       div{
+        justify-content: center;
+        background-color: rgba(123,198,199,0.8);
+        width: 500px;
+        height: 70px;
+        align-content: center;
+        border: solid 1px rgb(255, 255, 255);
+        font-family: sans-serif;
+        padding: 13px;
+       }
+    </style>
+</head>
+<body>
+    <main>
+        <div>Solo tengo una línea :D</div>
+        <div>Este texto ocupa algo más que el de al lado <br> Son dos lineas :o</div>
+        <div>Este es más largo que los otros dos y ocupa más líneas<br><br> Pero todos estos bloques tienen la misma altura y anchura, 
+            crecen o de contraen para repartirse el ancho disponible jiji</div>
+    </main>
+</body>
+</html>
